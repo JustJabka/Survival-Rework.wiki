@@ -1,5 +1,5 @@
 # Thirst bar
-Now the player has another new bar, the thirst bar. If the scale is completely empty, the player will take damage. To replenish your thirst bar, you need to drink water.
+Now the player has another new bar, the thirst bar. If the scale is completely empty, the player will take damage. To refill your thirst bar, you can drink: water, milk, various berries and fruits, or eat an ice cube.
 
 ![image](https://github.com/user-attachments/assets/8b38bc47-1723-4825-b932-cac91b189346)
 
