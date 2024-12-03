@@ -22,12 +22,6 @@
 ![image](https://github.com/user-attachments/assets/b20d2379-48b3-4de7-ab00-7b581359cd52)
 ![image](https://github.com/user-attachments/assets/37d5cd1b-b11c-4e1b-b1e0-d3f71c0d4521)
 
-### Iron Armor
-![image](https://github.com/user-attachments/assets/aa504379-ceba-4cc1-891e-e525f86dffc7)
-![image](https://github.com/user-attachments/assets/7fe4c01f-c396-455d-b730-736764b3e466)
-![image](https://github.com/user-attachments/assets/b573e71b-f3c5-4e41-8c2a-bf30e8d0e456)
-![image](https://github.com/user-attachments/assets/68327e1b-618e-4349-8a63-2bac087ce86b)
-
 
 
 # Medicine
