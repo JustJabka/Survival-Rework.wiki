@@ -19,4 +19,4 @@ Each of the fractures reduces the player's movement speed, and a hard fracture t
 
 > if you break your leg in a splint, you will have to wait 7.5 minutes for it to fuse up, even if the fracture was light
 
-![Splint craft](https://cdn.modrinth.com/data/cached_images/7c7bca299084934b6509cd4432f05b83dede36af.png)
+![Splint Craft](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/splint.png?raw=true)
