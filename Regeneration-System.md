@@ -11,7 +11,7 @@
 # Bleeding
 If player has less than 70% HP![Heart](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/heart.png?raw=true) and takes damage, a bleeding effect with N chances is triggered.
 
-**N - depends on chestplate that the player is wearing**
+**N - depends on armor that the player is wearing**
 1. ![no armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor_empty.png?raw=true) - ![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true) - 100%
 1. ![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor half](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor_half.png?raw=true) - ![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor half](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor_half.png?raw=true) - 85%
 1. ![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true) - ![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true)![armor](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Icons/armor.png?raw=true) - 75%
