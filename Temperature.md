@@ -7,7 +7,7 @@ The temperature of the player is affected by various factors:
 - The armor the player is currently wearing
 - Physical activity
 - The liquid the player is in
-- Heat sources, such as lava, lit furnace campfire, etc.
+- Heat sources, such as lava, lit furnace, campfire, etc.
 
 # Heat
 You can increase your resistance to heat by eating an Ice Cube, the effect duration is 32 seconds.
