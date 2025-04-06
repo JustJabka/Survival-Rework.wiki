@@ -1,39 +1,39 @@
 # Tools
 ### Flint Tools
-![image](https://github.com/user-attachments/assets/60827e1b-83e7-4ac4-9368-f0af23aa361f)
-![image](https://github.com/user-attachments/assets/0e0acd45-8190-46b5-ae4a-b561d1f63a11)
-![image](https://github.com/user-attachments/assets/b32fb74a-7fcb-40d0-867b-6fe4ccc99ce3)
-![image](https://github.com/user-attachments/assets/0b730d8b-58e7-450e-bafc-1591cdf8d2d8)
-![image](https://github.com/user-attachments/assets/859b3082-2585-4543-abb4-5a9e255f00f1)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/flint_knife.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/flint_pickaxe.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/flint_axe.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/flint_shovel.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/flint_hoe.png?raw=true)
 
 ### Copper Tools
-![image](https://github.com/user-attachments/assets/28f04287-454c-41c4-afcf-d62db26a84f7)
-![image](https://github.com/user-attachments/assets/2183f5e7-a708-4f37-a68c-2d554ba5a5b2)
-![image](https://github.com/user-attachments/assets/b6fee7c7-16a1-4e45-b59d-48d2f97856c3)
-![image](https://github.com/user-attachments/assets/5d78d777-b62b-4576-a54d-5f895f69d7f7)
-![image](https://github.com/user-attachments/assets/dbd9ca36-448e-4df9-bf57-a3713df2b7d4)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/copper_sword.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/copper_pickaxe.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/copper_axe.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/copper_shovel.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/copper_hoe.png?raw=true)
 
 
 
 # Armor
 ### Chainmail Armor
-![image](https://github.com/user-attachments/assets/84e58d91-8648-4918-8cb8-5cbb13ee272d)
-![image](https://github.com/user-attachments/assets/2f6f20dd-1817-4442-86f9-377641ad5a8f)
-![image](https://github.com/user-attachments/assets/b20d2379-48b3-4de7-ab00-7b581359cd52)
-![image](https://github.com/user-attachments/assets/37d5cd1b-b11c-4e1b-b1e0-d3f71c0d4521)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/chainmail_helmet.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/chainmail_chestplate.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/chainmail_leggings.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/chainmail_boots.png?raw=true)
 
 
 
 # Medicine
-![image](https://github.com/user-attachments/assets/3aa01dc8-bc22-4d86-af26-8c7515b207bf)
-![image](https://github.com/user-attachments/assets/2d428ee0-3347-45ed-bed3-1e99b7fa5675)
-![image](https://github.com/user-attachments/assets/1e1f6dc6-aa1c-40f9-bc4c-21d00048a6a2)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/splint.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/medicinal_powder.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/bandage.png?raw=true)
 
 
 
 # Thirst
-![image](https://github.com/user-attachments/assets/03aa2e17-60bb-450f-a8cd-bd6ebd705d33)
-![image](https://github.com/user-attachments/assets/514c4d4f-98fe-48a4-941b-3b151a11d27e)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/ice_cube.png?raw=true)
+![image](https://github.com/JustJabka/Survival-Rework/blob/main/wiki/Recipes/flask.png?raw=true)
 
 
 
