@@ -13,9 +13,9 @@ You can get an item by running the following command `loot give @s loot survival
 
 # Modify environment temperature
 ## Automatic generation
-Get the biome files for which you want to generate the temperature (for example: `plains.json`, `desert.json`, `snowy_taiga.json`) and place them in the same directory as the `main.py` file. Run the `main.py` file, if everything went well, it will generate a `temperatures.mcfunction` file.
+Get the biome files for which you want to generate the temperature (for example: `plains.json`, `desert.json`, `snowy_taiga.json`) and place them in the same directory as the [main.py](https://github.com/JustJabka/Survival-Rework/blob/main/main.py) file. Run the [main.py](https://github.com/JustJabka/Survival-Rework/blob/main/main.py) file, if everything went well, it will generate a `temperatures.mcfunction` file.
 ## Manual creation
-Create a file with the extension `.mcfunction', open it, then type the command to check the biome you want, and then return the temperature value set for the `survival_rework_jj` storage
+Create a file with the extension `.mcfunction`, open it, then type the command to check the biome you want, and then return the temperature value set for the `survival_rework_jj` storage
 ```hs
 # Example
 # [0] - minimum temperature (midnight)
@@ -27,11 +27,12 @@ Create a file with the extension `.mcfunction', open it, then type the command t
 execute if biome ~ ~ ~ minecraft:plains run return run data modify storage survival_rework_jj:main temperature set value [1550, 2550]
 execute if biome ~ ~ ~ minecraft:desert run return run data modify storage survival_rework_jj:main temperature set value [3300, 5500]
 execute if biome ~ ~ ~ minecraft:snowy_taiga run return run data modify storage survival_rework_jj:main temperature set value [-2500, -1500]
-etc...
+# etc...
 ```
 
 ##
 Put the generated/created function in your datapack, then create the `survival_rework_jj` namespace and navigate to it, create the file `biome_temperature.json` in the `tags/function/` directory
+
 Example of `biome_temperature.json`:
 ```json
 {
@@ -40,6 +41,39 @@ Example of `biome_temperature.json`:
         {
             "id": "my_namespace:path/to/function/temperatures"
         }
+    ]
+}
+```
+
+# Modify armor temperature
+Create the `survival_rework_jj` namespace in your datapack and navigate to it, create the files `metal.json` and `warm.json` in the `tags/item/armor` directory
+
+In `metal.json` you need to put armor made of some metal or other material that is a good thermal conductor
+
+Example of `metal.json`:
+```json
+{
+    "replace": false,
+    "values": [
+        "some_mod:copper_helmet",
+        "some_mod:copper_chestplate",
+        "some_mod:copper_leggings",
+        "some_mod:copper_boots"
+    ]
+}
+```
+
+In `warm.json` you need to put armor, which is a good thermal isolator
+
+Example of `warm.json`:
+```json
+{
+    "replace": false,
+    "values": [
+        "minecraft:leather_helmet",
+        "minecraft:leather_chestplate",
+        "minecraft:leather_leggings",
+        "minecraft:leather_boots"
     ]
 }
 ```
